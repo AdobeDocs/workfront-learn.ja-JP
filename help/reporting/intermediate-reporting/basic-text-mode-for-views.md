@@ -28,13 +28,11 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 autotag-review: '2026-05-06T02:12:30.619Z'
-source-git-commit: 03d522789acef5234d60733543ad10bf4bb8e092
+source-git-commit: f03009abbb6bf1d008b3ff708ab196a1aefd91ef
 workflow-type: tm+mt
-source-wordcount: 736
-ht-degree: 96%
-
+source-wordcount: '738'
+ht-degree: 95%
 ---
-
 # Workfrontのビューの基本的なテキストモードについて説明します
 
 
@@ -59,7 +57,7 @@ ht-degree: 96%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470791/?captions=jpn&quality=12&learn=on&enablevpops=0)
 
-## 「ビューの基本的なテキストモードについて」アクティビティ
+## 「Workfrontのビューの基本的なテキストモードを確認」アクティビティ
 
 ### タスク - 4 つ上の親のビュー
 
